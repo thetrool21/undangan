@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap');
+.container {
+    width: 300px;
+    text-align: center;
+    margin-left: 1000px;
+}
+p {
+    font-size: x-large;
+}
+body {
+    height: 90vh;
+    text-align: right;
+    align-content: center;
+    background-color: #4275d493;
+    background-image: url('https://c4.wallpaperflare.com/wallpaper/997/210/533/anime-attack-on-titan-attack-on-titan-levi-ackerman-wallpaper-preview.jpg');
+    background-size: cover;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+.button-location {
+    border-radius: 50%; 
+    width: 150px; 
+    height: 50px;
+    background-color: darkturquoise;
+    padding: 10px;
+    color: azure;
+    text-decoration: none;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    transition: 0.5s;
+}
+.couple h1{
+    margin: -3px;
+    font-family: momo signature;
+}
+.button-location:hover {
+    background-color: blue;
+}
